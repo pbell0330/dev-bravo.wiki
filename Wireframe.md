@@ -1,14 +1,68 @@
 # GameVault Wireframe
 
-The wireframe shows the basic layout of the GameVault application.
+```text
++--------------------------------------------------+
+|                 GAMEVAULT                        |
+|            My Game Backlog Tracker               |
++--------------------------------------------------+
+| Home | Sign In | Admin                           |
++--------------------------------------------------+
 
-The home page includes:
++--------------------------------------------------+
+| Welcome to GameVault!                            |
+| Keep track of games you want to play, are        |
+| playing, and have completed.                     |
++--------------------------------------------------+
 
-- Header with GameVault name
-- Navigation
-- Game backlog controls
-- Game cards
-- Add Game form
-- User controls
-- Status message
-- Footer
++--------------------------------------------------+
+| My Game Backlog                                  |
+|                                                  |
+| Search: [____________________]                   |
+|                                                  |
+| Status: [ All Games        v ]                   |
++--------------------------------------------------+
+
++--------------------------------------------------+
+| Games                                            |
+|                                                  |
+| +----------------------------------------------+ |
+| | Super Mario Odyssey                          | |
+| | Platform: Nintendo Switch                    | |
+| | Genre: Platformer                            | |
+| | Status: Completed                            | |
+| +----------------------------------------------+ |
+|                                                  |
+| +----------------------------------------------+ |
+| | Fortnite                                     | |
+| | Platform: PC                                 | |
+| | Genre: Battle Royale                         | |
+| | Status: Playing                              | |
+| +----------------------------------------------+ |
++--------------------------------------------------+
+
++--------------------------------------------------+
+| Add a Game                                      |
+|                                                  |
+| Game Name: [________________]                    |
+| Platform:  [________________]                    |
+| Genre:     [________________]                    |
+| Status:    [Want to Play     v]                 |
+|                                                  |
+|              [ Add Game ]                        |
++--------------------------------------------------+
+
++--------------------------------------------------+
+| User Panel                                       |
+| Welcome, Gamer!                                  |
+| Games in your backlog: 4                         |
+|                                                  |
+|              [ Clear Backlog ]                   |
++--------------------------------------------------+
+
+                 [ GameVault Toast ]
+              Game added successfully!
+
++--------------------------------------------------+
+| GameVault - Game Backlog Tracker                |
+| GitHub Profile | GameVault Source Code          |
++--------------------------------------------------+
